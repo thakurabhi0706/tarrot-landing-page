@@ -8,7 +8,7 @@ import { useState } from 'react'
 import { FaInstagram } from 'react-icons/fa'
 
 const WHATSAPP = 'https://wa.me/8621008909'
-const INSTAGRAM = 'https://instagram.com/yourusername'
+const INSTAGRAM = 'https://instagram.com/abhroditeandamethyst_1111'
 
 const services = [
   {
@@ -105,7 +105,7 @@ const drawAgain = () => {
 
           <a href="#" className="cinzel flex items-center gap-3 text-lg tracking-[0.18em]">
             <Moon className="text-[#c6a76b]" size={23} />
-            <span>DAUGHTER OF MOON</span>
+            <span>APHRODITE AND AMETHYST</span>
           </a>
 
           <div className="hidden items-center gap-9 text-sm text-[#c5b9ad] md:flex">
@@ -352,7 +352,7 @@ const drawAgain = () => {
                 </div>
 
                 <p className="relative cinzel text-[9px] tracking-[0.2em] text-[#d6b979] sm:text-xs">
-                  DAUGHTER OF MOON
+                  APHRODITE AND AMETHYST
                 </p>
               </div>
 
@@ -564,11 +564,11 @@ const drawAgain = () => {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 text-center sm:flex-row sm:text-left">
           <div className="cinzel flex items-center gap-3 text-sm tracking-widest">
             <Moon size={19} className="text-[#c6a76b]" />
-            DAUGHTER OF MOON
+            APHRODITE AND AMETHYST
           </div>
 
           <p className="text-xs text-[#887d8b]">
-            © {new Date().getFullYear()} DAUGHTER OF MOON. All rights reserved.
+            © {new Date().getFullYear()} APHRODITE AND AMETHYST. All rights reserved.
           </p>
 
           <div className="flex gap-5 text-[#c6a76b]">
