@@ -16,59 +16,65 @@ const services = [
     title: 'Love & Relationships',
     description: 'Explore emotional connections, relationship patterns and matters of the heart.',
     icon: Heart,
-    price: '₹499',
+    price: '₹299',
   },
   {
     number: '02',
     title: 'Career & Purpose',
     description: 'Find clarity around career choices, opportunities and your personal journey.',
     icon: Sun,
-    price: '₹599',
+    price: '₹399',
   },
   {
     number: '03',
     title: 'General Reading',
     description: 'A deeper look into your present energy, challenges and possible directions.',
     icon: Eye,
-    price: '₹399',
+    price: '₹199',
   },
 ]
 
 
 const tarotDeck = [
   {
-    name: 'The Star',
-    number: 'XVII',
-    keywords: 'Hope · Inspiration · Renewal',
-    meaning: 'A beautiful period of healing and renewed hope may be unfolding. Trust your journey and allow yourself to believe in new possibilities.',
-  },
-  {
-    name: 'The Moon',
-    number: 'XVIII',
-    keywords: 'Intuition · Mystery · Reflection',
-    meaning: 'Not everything is clear right now, and that is okay. Listen to your intuition, take your time, and look beyond what appears on the surface.',
-  },
-  {
-    name: 'The Sun',
-    number: 'XIX',
-    keywords: 'Joy · Success · Positivity',
-    meaning: 'A reminder to embrace happiness and confidence. Let your energy shine and make room for the opportunities coming your way.',
-  },
+  name: 'The Star',
+  number: 'XVII',
+  image: 'the-star.png',
+  keywords: 'Hope · Inspiration · Renewal',
+  meaning: 'A beautiful period of healing and renewed hope may be unfolding. Trust your journey and allow yourself to believe in new possibilities.',
+},
+{
+  name: 'The Moon',
+  number: 'XVIII',
+  image: 'the-moon.png',
+  keywords: 'Intuition · Mystery · Reflection',
+  meaning: 'Not everything is clear right now, and that is okay. Listen to your intuition, take your time, and look beyond what appears on the surface.',
+},
+{
+  name: 'The Sun',
+  number: 'XIX',
+  image: 'the-sun.png',
+  keywords: 'Joy · Success · Positivity',
+  meaning: 'A reminder to embrace happiness and confidence. Let your energy shine and make room for the opportunities coming your way.',
+},
   {
     name: 'The Lovers',
     number: 'VI',
+    image: 'the-lovers.png',
     keywords: 'Love · Connection · Choices',
     meaning: 'Pay attention to the connections in your life. Choose with honesty and let your decisions reflect what truly matters to you.',
   },
   {
     name: 'The Hermit',
     number: 'IX',
+    image: 'the-hermit.png',
     keywords: 'Wisdom · Solitude · Discovery',
     meaning: 'Sometimes the answers you seek are found within. Take a little time for yourself and reconnect with your inner voice.',
   },
   {
     name: 'The Magician',
     number: 'I',
+    image: 'the-magician.png',
     keywords: 'Manifestation · Power · Action',
     meaning: 'You may already have more resources and abilities than you realize. Believe in your potential and take the first step.',
   },
@@ -89,9 +95,7 @@ const [cards, setCards] = useState(() =>
 const [selectedCard, setSelectedCard] = useState(null)
 
 const drawAgain = () => {
-  setCards(
-    [...tarotDeck].sort(() => Math.random() - 0.5).slice(0, 3)
-  )
+  setCards([...tarotDeck].sort(() => Math.random() - 0.5).slice(0, 3))
   setSelectedCard(null)
 }
 
@@ -290,7 +294,7 @@ const drawAgain = () => {
 
             <div className="mt-8 flex items-center gap-3 text-sm italic text-[#d6b979]">
               <span className="h-px w-10 bg-[#c6a76b]" />
-              Your journey is uniquely yours.
+              Snehhhhhhhhhh
             </div>
           </div>
 
@@ -357,22 +361,17 @@ const drawAgain = () => {
               </div>
 
               {/* CARD FRONT */}
-              <div
-                className="absolute inset-0 flex flex-col items-center justify-between border border-[#c6a76b] bg-gradient-to-b from-[#30213b] to-[#160e20] p-3 shadow-xl [backface-visibility:hidden] [transform:rotateY(180deg)] sm:p-5"
-              >
-                <span className="cinzel text-xs tracking-[0.3em] text-[#d6b979]">
-                  {card.number}
-                </span>
+                <div className="absolute inset-0 overflow-hidden border border-[#c6a76b] bg-[#160e20] shadow-xl [backface-visibility:hidden] [transform:rotateY(180deg)]">
 
-                <div className="flex flex-col items-center gap-5">
-                  <Moon size={48} strokeWidth={0.9} className="text-[#d6b979]" />
-                  <Sparkles size={27} className="text-[#d6b979]" />
+                  <img
+                    src={`/tarot/${card.image}`}
+                    alt={card.name}
+                    className="h-full w-full object-cover"
+                  />
+
+                  <div className="absolute inset-0 border-[5px] border-[#c6a76b]/30 pointer-events-none" />
+
                 </div>
-
-                <p className="cinzel text-center text-xs tracking-wider text-[#e3c88c] sm:text-sm">
-                  {card.name}
-                </p>
-              </div>
 
             </div>
           </div>
