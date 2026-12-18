@@ -107,10 +107,14 @@ const drawAgain = () => {
       <nav className="relative z-20 border-b border-[#c6a76b]/15 bg-[#100b19]/90">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
 
-          <a href="#" className="cinzel flex items-center gap-3 text-lg tracking-[0.18em]">
-            <Moon className="text-[#c6a76b]" size={23} />
-            <span>APHRODITE AND AMETHYST</span>
-          </a>
+          <a href="#" className="cinzel flex items-center gap-4 text-lg tracking-[0.18em]">
+  <img
+    src="/logo.png"
+    alt="A&A Logo"
+    className="h-16 w-16 object-contain"
+  />
+  <span>APHRODITE AND AMETHYST</span>
+</a>
 
           <div className="hidden items-center gap-9 text-sm text-[#c5b9ad] md:flex">
             <a href="#home" className="transition hover:text-[#d6b979]">Home</a>
