@@ -8,7 +8,7 @@ import { useState } from 'react'
 import { FaInstagram } from 'react-icons/fa'
 
 const WHATSAPP = 'https://wa.me/8621008909'
-const INSTAGRAM = 'https://instagram.com/abhroditeandamethyst_1111'
+const INSTAGRAM = 'https://instagram.com/aphroditeandamethyst_1111'
 
 const services = [
   {
